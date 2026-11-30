@@ -143,6 +143,7 @@ import { electronBeamLithographyVacuumPathContaminationGuide } from "@/lib/elect
 import { electronBeamLithographyResistSelectionGuide } from "@/lib/electron-beam-lithography-resist-selection-guide-article";
 import { opticalEncoderRetrofitLegacyStageGuide } from "@/lib/optical-encoder-retrofit-legacy-stage-guide-article";
 import { opticalEncoderInstallationMechanicalToleranceGuide } from "@/lib/optical-encoder-installation-mechanical-tolerance-guide-article";
+import { opticalEncoderAbsoluteVsIncrementalSelectionGuide } from "@/lib/optical-encoder-absolute-vs-incremental-selection-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -254,6 +255,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+  "optical-encoder-absolute-vs-incremental-selection-guide": opticalEncoderAbsoluteVsIncrementalSelectionGuide,
   "maskless-lithography-advanced-packaging-rdl-guide": masklessLithographyAdvancedPackagingRdlGuide,
   "optical-encoder-cleanroom-low-particle-scale-selection-guide": opticalEncoderCleanroomLowParticleScaleSelectionGuide,
   "maskless-lithography-in-house-vs-outsourced-patterning-guide": masklessLithographyInHouseVsOutsourcedPatterningGuide,
