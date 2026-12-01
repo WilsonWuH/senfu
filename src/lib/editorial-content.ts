@@ -1,6 +1,7 @@
 import { grayscaleLithographySystemSelection } from "@/lib/grayscale-lithography-article";
 import { linearEncoderScaleLengthSelectionGuide } from "@/lib/linear-encoder-scale-length-selection-guide-article";
 import { masklessLithographyInHouseVsOutsourcedPatterningGuide } from "@/lib/maskless-lithography-in-house-vs-outsourced-patterning-guide-article";
+import { maskAlignerToMasklessUpgradeEconomicsGuide } from "@/lib/mask-aligner-to-maskless-upgrade-economics-guide-article";
 import { masklessLithographyAdvancedPackagingRdlGuide } from "@/lib/maskless-lithography-advanced-packaging-rdl-guide-article";
 import { opticalEncoderCleanroomLowParticleScaleSelectionGuide } from "@/lib/optical-encoder-cleanroom-low-particle-scale-selection-guide-article";
 import { maskAlignerVsStepperLabCleanroomGuide } from "@/lib/mask-aligner-vs-stepper-lab-cleanroom-guide-article";
@@ -255,6 +256,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+  "mask-aligner-to-maskless-upgrade-economics-guide": maskAlignerToMasklessUpgradeEconomicsGuide,
   "optical-encoder-absolute-vs-incremental-selection-guide": opticalEncoderAbsoluteVsIncrementalSelectionGuide,
   "maskless-lithography-advanced-packaging-rdl-guide": masklessLithographyAdvancedPackagingRdlGuide,
   "optical-encoder-cleanroom-low-particle-scale-selection-guide": opticalEncoderCleanroomLowParticleScaleSelectionGuide,
