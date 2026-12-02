@@ -145,6 +145,7 @@ import { electronBeamLithographyResistSelectionGuide } from "@/lib/electron-beam
 import { opticalEncoderRetrofitLegacyStageGuide } from "@/lib/optical-encoder-retrofit-legacy-stage-guide-article";
 import { opticalEncoderInstallationMechanicalToleranceGuide } from "@/lib/optical-encoder-installation-mechanical-tolerance-guide-article";
 import { opticalEncoderAbsoluteVsIncrementalSelectionGuide } from "@/lib/optical-encoder-absolute-vs-incremental-selection-guide-article";
+import { compactStageEncoderSelectionGuide } from "@/lib/compact-stage-encoder-selection-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -257,6 +258,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 
 export const technologyPages: Record<string, EditorialPage> = {
   "mask-aligner-to-maskless-upgrade-economics-guide": maskAlignerToMasklessUpgradeEconomicsGuide,
+  "compact-stage-encoder-selection-guide": compactStageEncoderSelectionGuide,
   "optical-encoder-absolute-vs-incremental-selection-guide": opticalEncoderAbsoluteVsIncrementalSelectionGuide,
   "maskless-lithography-advanced-packaging-rdl-guide": masklessLithographyAdvancedPackagingRdlGuide,
   "optical-encoder-cleanroom-low-particle-scale-selection-guide": opticalEncoderCleanroomLowParticleScaleSelectionGuide,
