@@ -146,6 +146,7 @@ import { opticalEncoderRetrofitLegacyStageGuide } from "@/lib/optical-encoder-re
 import { opticalEncoderInstallationMechanicalToleranceGuide } from "@/lib/optical-encoder-installation-mechanical-tolerance-guide-article";
 import { opticalEncoderAbsoluteVsIncrementalSelectionGuide } from "@/lib/optical-encoder-absolute-vs-incremental-selection-guide-article";
 import { compactStageEncoderSelectionGuide } from "@/lib/compact-stage-encoder-selection-guide-article";
+import { opticalEncoderEsdElectrostaticDischargeProtectionGuide } from "@/lib/optical-encoder-esd-electrostatic-discharge-protection-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -506,4 +507,5 @@ export const technologyPages: Record<string, EditorialPage> = {
   "hexapod-stage-encoder-feedback-guide": hexapodStageEncoderFeedbackGuide,
   "optical-encoder-datasheet-specifications-guide": opticalEncoderDatasheetSpecificationsGuide,
   "optical-encoder-second-source-qualification-guide": opticalEncoderSecondSourceQualificationGuide,
+  "optical-encoder-esd-electrostatic-discharge-protection-guide": opticalEncoderEsdElectrostaticDischargeProtectionGuide,
 };
