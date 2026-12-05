@@ -59,6 +59,7 @@ import { masklessLithographyDataPreparationPatternFidelity } from "@/lib/maskles
 import { masklessLithographySiteEnvironmentalRequirementsGuide } from "@/lib/maskless-lithography-site-environmental-requirements-guide-article";
 import { opticalEncoderIlluminatorLedLifetimeGuide } from "@/lib/optical-encoder-illuminator-led-lifetime-guide-article";
 import { opticalEncoderHighTemperatureEnvironmentSelectionGuide } from "@/lib/optical-encoder-high-temperature-environment-selection-guide-article";
+import { opticalEncoderHighAccelerationDirectDriveSelectionGuide } from "@/lib/optical-encoder-high-acceleration-direct-drive-selection-guide-article";
 import { opticalEncoderObsolescenceLifecycleSupportGuide } from "@/lib/optical-encoder-obsolescence-lifecycle-support-guide-article";
 import { opticalEncoderInterfaceProtocolsBissEndatGuide } from "@/lib/optical-encoder-interface-protocols-biss-endat-guide-article";
 import { opticalEncoderAbbeErrorMeasurementGuide } from "@/lib/optical-encoder-abbe-error-measurement-guide-article";
@@ -259,6 +260,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+  "optical-encoder-high-acceleration-direct-drive-selection-guide": opticalEncoderHighAccelerationDirectDriveSelectionGuide,
   "mask-aligner-to-maskless-upgrade-economics-guide": maskAlignerToMasklessUpgradeEconomicsGuide,
   "compact-stage-encoder-selection-guide": compactStageEncoderSelectionGuide,
   "optical-encoder-absolute-vs-incremental-selection-guide": opticalEncoderAbsoluteVsIncrementalSelectionGuide,
