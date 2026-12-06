@@ -149,6 +149,7 @@ import { opticalEncoderInstallationMechanicalToleranceGuide } from "@/lib/optica
 import { opticalEncoderAbsoluteVsIncrementalSelectionGuide } from "@/lib/optical-encoder-absolute-vs-incremental-selection-guide-article";
 import { compactStageEncoderSelectionGuide } from "@/lib/compact-stage-encoder-selection-guide-article";
 import { opticalEncoderEsdElectrostaticDischargeProtectionGuide } from "@/lib/optical-encoder-esd-electrostatic-discharge-protection-guide-article";
+import { opticalEncoderGimbalBeamSteeringFeedbackGuide } from "@/lib/optical-encoder-gimbal-beam-steering-feedback-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -511,5 +512,6 @@ export const technologyPages: Record<string, EditorialPage> = {
   "optical-encoder-datasheet-specifications-guide": opticalEncoderDatasheetSpecificationsGuide,
   "optical-encoder-second-source-qualification-guide": opticalEncoderSecondSourceQualificationGuide,
   "optical-encoder-esd-electrostatic-discharge-protection-guide": opticalEncoderEsdElectrostaticDischargeProtectionGuide,
+  "optical-encoder-gimbal-beam-steering-feedback-guide": opticalEncoderGimbalBeamSteeringFeedbackGuide,
   "optical-encoder-high-temperature-environment-selection-guide": opticalEncoderHighTemperatureEnvironmentSelectionGuide,
 };
