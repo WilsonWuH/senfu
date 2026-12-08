@@ -111,6 +111,7 @@ import { precisionStageVibrationIsolationFloorVibrationCriteriaGuide } from "@/l
 import { multiAxisStageCrossCouplingErrorGuide } from "@/lib/multi-axis-stage-cross-coupling-error-guide-article";
 import { encoderReadheadGainMarginAdjustment } from "@/lib/encoder-readhead-gain-margin-adjustment-article";
 import { opticalEncoderQuadrantPhotodetectorAlignmentGuide } from "@/lib/optical-encoder-quadrant-photodetector-alignment-guide-article";
+import { opticalEncoderDirectVsIndirectMeasurementGuide } from "@/lib/optical-encoder-direct-vs-indirect-measurement-guide-article";
 import { lithographyWriteOnTheFlyEncoderSynchronizationGuide } from "@/lib/lithography-write-on-the-fly-encoder-synchronization-guide-article";
 import { encoderCalibrationArtifactsTraceabilityGuide } from "@/lib/encoder-calibration-artifacts-traceability-guide-article";
 import { opticalEncoderFactoryAuditChecklistGuide } from "@/lib/optical-encoder-factory-audit-checklist-guide-article";
@@ -262,6 +263,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+  "optical-encoder-direct-vs-indirect-measurement-guide": opticalEncoderDirectVsIndirectMeasurementGuide,
   "optical-encoder-quadrant-photodetector-alignment-guide": opticalEncoderQuadrantPhotodetectorAlignmentGuide,
   "optical-encoder-high-acceleration-direct-drive-selection-guide": opticalEncoderHighAccelerationDirectDriveSelectionGuide,
   "mask-aligner-to-maskless-upgrade-economics-guide": maskAlignerToMasklessUpgradeEconomicsGuide,
