@@ -152,6 +152,7 @@ import { opticalEncoderAbsoluteVsIncrementalSelectionGuide } from "@/lib/optical
 import { compactStageEncoderSelectionGuide } from "@/lib/compact-stage-encoder-selection-guide-article";
 import { opticalEncoderEsdElectrostaticDischargeProtectionGuide } from "@/lib/optical-encoder-esd-electrostatic-discharge-protection-guide-article";
 import { opticalEncoderGimbalBeamSteeringFeedbackGuide } from "@/lib/optical-encoder-gimbal-beam-steering-feedback-guide-article";
+import { opticalEncoderPropagationDelayDynamicErrorGuide } from "@/lib/optical-encoder-propagation-delay-dynamic-error-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -263,6 +264,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+"optical-encoder-propagation-delay-dynamic-error-guide": opticalEncoderPropagationDelayDynamicErrorGuide,
   "optical-encoder-direct-vs-indirect-measurement-guide": opticalEncoderDirectVsIndirectMeasurementGuide,
   "optical-encoder-quadrant-photodetector-alignment-guide": opticalEncoderQuadrantPhotodetectorAlignmentGuide,
   "optical-encoder-high-acceleration-direct-drive-selection-guide": opticalEncoderHighAccelerationDirectDriveSelectionGuide,
@@ -518,4 +520,4 @@ export const technologyPages: Record<string, EditorialPage> = {
   "optical-encoder-esd-electrostatic-discharge-protection-guide": opticalEncoderEsdElectrostaticDischargeProtectionGuide,
   "optical-encoder-gimbal-beam-steering-feedback-guide": opticalEncoderGimbalBeamSteeringFeedbackGuide,
   "optical-encoder-high-temperature-environment-selection-guide": opticalEncoderHighTemperatureEnvironmentSelectionGuide,
-};
+  };
