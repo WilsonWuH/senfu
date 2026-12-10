@@ -153,6 +153,7 @@ import { compactStageEncoderSelectionGuide } from "@/lib/compact-stage-encoder-s
 import { opticalEncoderEsdElectrostaticDischargeProtectionGuide } from "@/lib/optical-encoder-esd-electrostatic-discharge-protection-guide-article";
 import { opticalEncoderGimbalBeamSteeringFeedbackGuide } from "@/lib/optical-encoder-gimbal-beam-steering-feedback-guide-article";
 import { opticalEncoderPropagationDelayDynamicErrorGuide } from "@/lib/optical-encoder-propagation-delay-dynamic-error-guide-article";
+import { opticalEncoderScaleCleaningProcedureMaintenanceGuide } from "@/lib/optical-encoder-scale-cleaning-procedure-maintenance-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -264,6 +265,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+"optical-encoder-scale-cleaning-procedure-maintenance-guide": opticalEncoderScaleCleaningProcedureMaintenanceGuide,
 "optical-encoder-propagation-delay-dynamic-error-guide": opticalEncoderPropagationDelayDynamicErrorGuide,
   "optical-encoder-direct-vs-indirect-measurement-guide": opticalEncoderDirectVsIndirectMeasurementGuide,
   "optical-encoder-quadrant-photodetector-alignment-guide": opticalEncoderQuadrantPhotodetectorAlignmentGuide,
