@@ -155,6 +155,7 @@ import { opticalEncoderGimbalBeamSteeringFeedbackGuide } from "@/lib/optical-enc
 import { opticalEncoderPropagationDelayDynamicErrorGuide } from "@/lib/optical-encoder-propagation-delay-dynamic-error-guide-article";
 import { opticalEncoderScaleCondensationFoggingHumidEnvironmentGuide } from "@/lib/optical-encoder-scale-condensation-fogging-humid-environment-guide-article";
 import { opticalEncoderScaleCleaningProcedureMaintenanceGuide } from "@/lib/optical-encoder-scale-cleaning-procedure-maintenance-guide-article";
+import { opticalEncoderGalvoScannerFeedbackGuide } from "@/lib/optical-encoder-galvo-scanner-feedback-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -266,6 +267,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+  "optical-encoder-galvo-scanner-feedback-guide": opticalEncoderGalvoScannerFeedbackGuide,
 "optical-encoder-scale-cleaning-procedure-maintenance-guide": opticalEncoderScaleCleaningProcedureMaintenanceGuide,
 "optical-encoder-scale-condensation-fogging-humid-environment-guide": opticalEncoderScaleCondensationFoggingHumidEnvironmentGuide,
 "optical-encoder-propagation-delay-dynamic-error-guide": opticalEncoderPropagationDelayDynamicErrorGuide,
