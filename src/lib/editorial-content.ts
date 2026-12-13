@@ -156,6 +156,7 @@ import { opticalEncoderPropagationDelayDynamicErrorGuide } from "@/lib/optical-e
 import { opticalEncoderScaleCondensationFoggingHumidEnvironmentGuide } from "@/lib/optical-encoder-scale-condensation-fogging-humid-environment-guide-article";
 import { opticalEncoderScaleCleaningProcedureMaintenanceGuide } from "@/lib/optical-encoder-scale-cleaning-procedure-maintenance-guide-article";
 import { opticalEncoderGalvoScannerFeedbackGuide } from "@/lib/optical-encoder-galvo-scanner-feedback-guide-article";
+import { opticalEncoderSelfHeatingThermalManagementGuide } from "@/lib/optical-encoder-self-heating-thermal-management-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -268,6 +269,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 
 export const technologyPages: Record<string, EditorialPage> = {
   "optical-encoder-galvo-scanner-feedback-guide": opticalEncoderGalvoScannerFeedbackGuide,
+  "optical-encoder-self-heating-thermal-management-guide": opticalEncoderSelfHeatingThermalManagementGuide,
 "optical-encoder-scale-cleaning-procedure-maintenance-guide": opticalEncoderScaleCleaningProcedureMaintenanceGuide,
 "optical-encoder-scale-condensation-fogging-humid-environment-guide": opticalEncoderScaleCondensationFoggingHumidEnvironmentGuide,
 "optical-encoder-propagation-delay-dynamic-error-guide": opticalEncoderPropagationDelayDynamicErrorGuide,
