@@ -59,6 +59,7 @@ import { masklessLithographyDataPreparationPatternFidelity } from "@/lib/maskles
 import { masklessLithographySiteEnvironmentalRequirementsGuide } from "@/lib/maskless-lithography-site-environmental-requirements-guide-article";
 import { opticalEncoderIlluminatorLedLifetimeGuide } from "@/lib/optical-encoder-illuminator-led-lifetime-guide-article";
 import { opticalEncoderHighTemperatureEnvironmentSelectionGuide } from "@/lib/optical-encoder-high-temperature-environment-selection-guide-article";
+import { opticalEncoderScaleAccuracyGradeSelectionGuide } from "@/lib/optical-encoder-scale-accuracy-grade-selection-guide-article";
 import { opticalEncoderHighAccelerationDirectDriveSelectionGuide } from "@/lib/optical-encoder-high-acceleration-direct-drive-selection-guide-article";
 import { opticalEncoderObsolescenceLifecycleSupportGuide } from "@/lib/optical-encoder-obsolescence-lifecycle-support-guide-article";
 import { opticalEncoderInterfaceProtocolsBissEndatGuide } from "@/lib/optical-encoder-interface-protocols-biss-endat-guide-article";
@@ -528,4 +529,5 @@ export const technologyPages: Record<string, EditorialPage> = {
   "optical-encoder-esd-electrostatic-discharge-protection-guide": opticalEncoderEsdElectrostaticDischargeProtectionGuide,
   "optical-encoder-gimbal-beam-steering-feedback-guide": opticalEncoderGimbalBeamSteeringFeedbackGuide,
   "optical-encoder-high-temperature-environment-selection-guide": opticalEncoderHighTemperatureEnvironmentSelectionGuide,
+  "optical-encoder-scale-accuracy-grade-selection-guide": opticalEncoderScaleAccuracyGradeSelectionGuide,
   };
