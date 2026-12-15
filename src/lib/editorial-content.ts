@@ -60,6 +60,7 @@ import { masklessLithographySiteEnvironmentalRequirementsGuide } from "@/lib/mas
 import { opticalEncoderIlluminatorLedLifetimeGuide } from "@/lib/optical-encoder-illuminator-led-lifetime-guide-article";
 import { opticalEncoderHighTemperatureEnvironmentSelectionGuide } from "@/lib/optical-encoder-high-temperature-environment-selection-guide-article";
 import { opticalEncoderScaleAccuracyGradeSelectionGuide } from "@/lib/optical-encoder-scale-accuracy-grade-selection-guide-article";
+import { opticalEncoderSubstrateThermalExpansionMismatchGuide } from "@/lib/optical-encoder-substrate-thermal-expansion-mismatch-guide-article";
 import { opticalEncoderHighAccelerationDirectDriveSelectionGuide } from "@/lib/optical-encoder-high-acceleration-direct-drive-selection-guide-article";
 import { opticalEncoderObsolescenceLifecycleSupportGuide } from "@/lib/optical-encoder-obsolescence-lifecycle-support-guide-article";
 import { opticalEncoderInterfaceProtocolsBissEndatGuide } from "@/lib/optical-encoder-interface-protocols-biss-endat-guide-article";
@@ -530,4 +531,5 @@ export const technologyPages: Record<string, EditorialPage> = {
   "optical-encoder-gimbal-beam-steering-feedback-guide": opticalEncoderGimbalBeamSteeringFeedbackGuide,
   "optical-encoder-high-temperature-environment-selection-guide": opticalEncoderHighTemperatureEnvironmentSelectionGuide,
   "optical-encoder-scale-accuracy-grade-selection-guide": opticalEncoderScaleAccuracyGradeSelectionGuide,
+  "optical-encoder-substrate-thermal-expansion-mismatch-guide": opticalEncoderSubstrateThermalExpansionMismatchGuide,
   };
