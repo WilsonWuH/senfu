@@ -159,6 +159,7 @@ import { opticalEncoderScaleCondensationFoggingHumidEnvironmentGuide } from "@/l
 import { opticalEncoderScaleCleaningProcedureMaintenanceGuide } from "@/lib/optical-encoder-scale-cleaning-procedure-maintenance-guide-article";
 import { opticalEncoderGalvoScannerFeedbackGuide } from "@/lib/optical-encoder-galvo-scanner-feedback-guide-article";
 import { opticalEncoderSelfHeatingThermalManagementGuide } from "@/lib/optical-encoder-self-heating-thermal-management-guide-article";
+import { opticalEncoderReadheadTiltAngleOptimizationGuide } from "@/lib/optical-encoder-readhead-tilt-angle-optimization-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -270,6 +271,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+  "optical-encoder-readhead-tilt-angle-optimization-guide": opticalEncoderReadheadTiltAngleOptimizationGuide,
   "optical-encoder-galvo-scanner-feedback-guide": opticalEncoderGalvoScannerFeedbackGuide,
   "optical-encoder-self-heating-thermal-management-guide": opticalEncoderSelfHeatingThermalManagementGuide,
 "optical-encoder-scale-cleaning-procedure-maintenance-guide": opticalEncoderScaleCleaningProcedureMaintenanceGuide,
