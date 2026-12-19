@@ -161,6 +161,7 @@ import { opticalEncoderGalvoScannerFeedbackGuide } from "@/lib/optical-encoder-g
 import { opticalEncoderSelfHeatingThermalManagementGuide } from "@/lib/optical-encoder-self-heating-thermal-management-guide-article";
 import { opticalEncoderReadheadTiltAngleOptimizationGuide } from "@/lib/optical-encoder-readhead-tilt-angle-optimization-guide-article";
 import { opticalEncoderCoarseFineDualStageFeedbackGuide } from "@/lib/optical-encoder-coarse-fine-dual-stage-feedback-guide-article";
+import { opticalEncoderRapidPrototypeStageFeedbackGuide } from "@/lib/optical-encoder-rapid-prototype-stage-feedback-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -272,6 +273,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+  "optical-encoder-rapid-prototype-stage-feedback-guide": opticalEncoderRapidPrototypeStageFeedbackGuide,
   "optical-encoder-coarse-fine-dual-stage-feedback-guide": opticalEncoderCoarseFineDualStageFeedbackGuide,
   "optical-encoder-readhead-tilt-angle-optimization-guide": opticalEncoderReadheadTiltAngleOptimizationGuide,
   "optical-encoder-galvo-scanner-feedback-guide": opticalEncoderGalvoScannerFeedbackGuide,
