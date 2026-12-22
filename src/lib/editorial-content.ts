@@ -164,6 +164,7 @@ import { opticalEncoderCoarseFineDualStageFeedbackGuide } from "@/lib/optical-en
 import { opticalEncoderRapidPrototypeStageFeedbackGuide } from "@/lib/optical-encoder-rapid-prototype-stage-feedback-guide-article";
 import { masklessLithographyBacksideReflectionStrayLightGuide } from "@/lib/maskless-lithography-backside-reflection-stray-light-guide-article";
 import { electronBeamLithographyBeamCurrentMonitoringDoseStabilityGuide } from "@/lib/electron-beam-lithography-beam-current-monitoring-dose-stability-guide-article";
+import { electronBeamLithographyBeamSpotSizeResolutionGuide } from "@/lib/electron-beam-lithography-beam-spot-size-resolution-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -275,6 +276,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+  "electron-beam-lithography-beam-spot-size-resolution-guide": electronBeamLithographyBeamSpotSizeResolutionGuide,
   "maskless-lithography-backside-reflection-stray-light-guide": masklessLithographyBacksideReflectionStrayLightGuide,
   "electron-beam-lithography-beam-current-monitoring-dose-stability-guide": electronBeamLithographyBeamCurrentMonitoringDoseStabilityGuide,
   "optical-encoder-rapid-prototype-stage-feedback-guide": opticalEncoderRapidPrototypeStageFeedbackGuide,
