@@ -165,6 +165,7 @@ import { opticalEncoderRapidPrototypeStageFeedbackGuide } from "@/lib/optical-en
 import { masklessLithographyBacksideReflectionStrayLightGuide } from "@/lib/maskless-lithography-backside-reflection-stray-light-guide-article";
 import { electronBeamLithographyBeamCurrentMonitoringDoseStabilityGuide } from "@/lib/electron-beam-lithography-beam-current-monitoring-dose-stability-guide-article";
 import { electronBeamLithographyBeamSpotSizeResolutionGuide } from "@/lib/electron-beam-lithography-beam-spot-size-resolution-guide-article";
+import { opticalEncoderGratingPitchSelectionGuideArticle } from "@/lib/optical-encoder-grating-pitch-selection-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -276,6 +277,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+  "optical-encoder-grating-pitch-selection-guide": opticalEncoderGratingPitchSelectionGuideArticle,
   "electron-beam-lithography-beam-spot-size-resolution-guide": electronBeamLithographyBeamSpotSizeResolutionGuide,
   "maskless-lithography-backside-reflection-stray-light-guide": masklessLithographyBacksideReflectionStrayLightGuide,
   "electron-beam-lithography-beam-current-monitoring-dose-stability-guide": electronBeamLithographyBeamCurrentMonitoringDoseStabilityGuide,
