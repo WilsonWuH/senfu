@@ -168,6 +168,7 @@ import { electronBeamLithographyBeamCurrentMonitoringDoseStabilityGuide } from "
 import { electronBeamLithographyBeamSpotSizeResolutionGuide } from "@/lib/electron-beam-lithography-beam-spot-size-resolution-guide-article";
 import { opticalEncoderGratingPitchSelectionGuideArticle } from "@/lib/optical-encoder-grating-pitch-selection-guide-article";
 import { electronBeamLithographyGrayscaleDoseModulationGuideArticle } from "@/lib/electron-beam-lithography-grayscale-dose-modulation-guide-article";
+import { opticalEncoderMovingScaleVsMovingReadheadGuide } from "@/lib/optical-encoder-moving-scale-vs-moving-readhead-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -279,6 +280,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+  "optical-encoder-moving-scale-vs-moving-readhead-guide": opticalEncoderMovingScaleVsMovingReadheadGuide,
   "electron-beam-lithography-grayscale-dose-modulation-guide": electronBeamLithographyGrayscaleDoseModulationGuideArticle,
   "optical-encoder-grating-pitch-selection-guide": opticalEncoderGratingPitchSelectionGuideArticle,
   "electron-beam-lithography-beam-spot-size-resolution-guide": electronBeamLithographyBeamSpotSizeResolutionGuide,
