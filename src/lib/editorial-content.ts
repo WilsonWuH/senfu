@@ -38,6 +38,7 @@ import { opticalEncoderResolutionVsAccuracyTradeoffs } from "@/lib/optical-encod
 import { angularEncoderAxisEccentricityErrorGuide } from "@/lib/angular-encoder-axis-eccentricity-error-guide-article";
 import { masklessLithographyCostOfOwnership } from "@/lib/maskless-lithography-cost-of-ownership-article";
 import { linearEncoderInstallationAlignmentErrors } from "@/lib/linear-encoder-installation-alignment-errors-article";
+import { opticalEncoderFunctionalSafetySILFeedbackGuide } from "@/lib/optical-encoder-functional-safety-sil-feedback-guide-article";
 import { angularEncoderAccuracyVerificationProtocol } from "@/lib/angular-encoder-accuracy-verification-protocol-article";
 import { laserDirectImagingVsMasklessLithography } from "@/lib/laser-direct-imaging-vs-maskless-lithography-article";
 import { encoderEmcCableRoutingGroundingGuide } from "@/lib/encoder-emc-cable-routing-grounding-guide-article";
@@ -280,6 +281,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+  "optical-encoder-functional-safety-sil-feedback-guide": opticalEncoderFunctionalSafetySILFeedbackGuide,
   "optical-encoder-moving-scale-vs-moving-readhead-guide": opticalEncoderMovingScaleVsMovingReadheadGuide,
   "electron-beam-lithography-grayscale-dose-modulation-guide": electronBeamLithographyGrayscaleDoseModulationGuideArticle,
   "optical-encoder-grating-pitch-selection-guide": opticalEncoderGratingPitchSelectionGuideArticle,
