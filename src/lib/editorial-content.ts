@@ -172,6 +172,7 @@ import { electronBeamLithographyGrayscaleDoseModulationGuideArticle } from "@/li
 import { opticalEncoderMovingScaleVsMovingReadheadGuide } from "@/lib/optical-encoder-moving-scale-vs-moving-readhead-guide-article";
 import { masklessLithographyMicrofluidicDevicePrototypingGuide } from "@/lib/maskless-lithography-microfluidic-device-prototyping-guide-article";
 import { masklessLithographyMEMSDevicePatterningGuide } from "@/lib/maskless-lithography-mems-device-patterning-guide-article";
+import { opticalEncoderLongTravelSplicedScaleGuide } from "@/lib/optical-encoder-long-travel-spliced-scale-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -283,6 +284,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+  "optical-encoder-long-travel-spliced-scale-guide": opticalEncoderLongTravelSplicedScaleGuide,
   "maskless-lithography-mems-device-patterning-guide": masklessLithographyMEMSDevicePatterningGuide,
   "maskless-lithography-microfluidic-device-prototyping-guide": masklessLithographyMicrofluidicDevicePrototypingGuide,
   "optical-encoder-functional-safety-sil-feedback-guide": opticalEncoderFunctionalSafetySILFeedbackGuide,
