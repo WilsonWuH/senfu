@@ -173,6 +173,7 @@ import { opticalEncoderMovingScaleVsMovingReadheadGuide } from "@/lib/optical-en
 import { masklessLithographyMicrofluidicDevicePrototypingGuide } from "@/lib/maskless-lithography-microfluidic-device-prototyping-guide-article";
 import { masklessLithographyMEMSDevicePatterningGuide } from "@/lib/maskless-lithography-mems-device-patterning-guide-article";
 import { opticalEncoderLongTravelSplicedScaleGuide } from "@/lib/optical-encoder-long-travel-spliced-scale-guide-article";
+import { masklessLithographyColorFilterPatterningGuide } from "@/lib/maskless-lithography-color-filter-patterning-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -560,4 +561,5 @@ export const technologyPages: Record<string, EditorialPage> = {
   "optical-encoder-high-temperature-environment-selection-guide": opticalEncoderHighTemperatureEnvironmentSelectionGuide,
   "optical-encoder-scale-accuracy-grade-selection-guide": opticalEncoderScaleAccuracyGradeSelectionGuide,
   "optical-encoder-substrate-thermal-expansion-mismatch-guide": opticalEncoderSubstrateThermalExpansionMismatchGuide,
+  "maskless-lithography-color-filter-patterning-guide": masklessLithographyColorFilterPatterningGuide,
   };
