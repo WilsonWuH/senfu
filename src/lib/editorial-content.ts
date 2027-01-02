@@ -174,6 +174,7 @@ import { masklessLithographyMicrofluidicDevicePrototypingGuide } from "@/lib/mas
 import { masklessLithographyMEMSDevicePatterningGuide } from "@/lib/maskless-lithography-mems-device-patterning-guide-article";
 import { opticalEncoderLongTravelSplicedScaleGuide } from "@/lib/optical-encoder-long-travel-spliced-scale-guide-article";
 import { masklessLithographyColorFilterPatterningGuide } from "@/lib/maskless-lithography-color-filter-patterning-guide-article";
+import { masklessLithographyPdmsSoftLithographyMasterGuide } from "@/lib/maskless-lithography-pdms-soft-lithography-master-guide-article";
 
 export type EditorialImage = {
   src: string;
@@ -285,6 +286,7 @@ export const applicationPages: Record<string, EditorialPage> = {
 };
 
 export const technologyPages: Record<string, EditorialPage> = {
+  "maskless-lithography-pdms-soft-lithography-master-guide": masklessLithographyPdmsSoftLithographyMasterGuide,
   "optical-encoder-long-travel-spliced-scale-guide": opticalEncoderLongTravelSplicedScaleGuide,
   "maskless-lithography-mems-device-patterning-guide": masklessLithographyMEMSDevicePatterningGuide,
   "maskless-lithography-microfluidic-device-prototyping-guide": masklessLithographyMicrofluidicDevicePrototypingGuide,
